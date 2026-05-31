@@ -11,4 +11,7 @@ RUN npm install
 # now copy rest of app
 COPY . .
 
+# document the port the worker listens on
+EXPOSE 3000
+
 CMD ["node", "pdfWorker.js"]
